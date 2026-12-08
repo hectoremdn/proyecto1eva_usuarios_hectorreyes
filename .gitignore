@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+/fotos/
+/package-lock.json
+/chuleta-modificacion.md
+
+c-modificacion.md

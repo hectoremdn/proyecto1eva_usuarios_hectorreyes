@@ -1,0 +1,11 @@
+{
+  "name": "api-usuarios",
+  "version": "1.0.0",
+  "description": "API de usuarios hecha con Node.js puro, sin dependencias",
+  "type": "module",
+  "main": "api.js",
+  "scripts": {
+    "start": "node api.js",
+    "test": "node --test"
+  }
+}

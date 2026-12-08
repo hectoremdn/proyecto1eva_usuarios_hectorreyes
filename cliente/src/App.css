@@ -1,0 +1,40 @@
+/* Página y contenedor, según los frames del prototipo de Figma */
+body {
+  margin: 0;
+  background: #F8FAFC;
+}
+
+.pagina {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 183px 16px 40px;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  box-sizing: border-box;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 40px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+}
+
+.titulo {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 36px;
+  color: #0F172A;
+}
+
+.error {
+  margin: 0;
+  font-size: 16px;
+  color: #B91C1C;
+}
